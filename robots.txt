@@ -1,0 +1,2 @@
+User-agent: *
+Disallow: /Milena_Marinkovic_CV.pdf
